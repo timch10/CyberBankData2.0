@@ -1,0 +1,160 @@
+CyberVault Ultimate - Cyberpunk Banking & Messenger Application
+📱 Project Overview
+CyberVault Ultimate is a feature-rich cyberpunk-themed banking and messaging application built with Python and Tkinter. It combines virtual banking, real-time messaging, social features, and mini-games in a stylish dark-themed interface with liquid animations and neon accents.
+
+🚀 Key Features
+💰 Banking System
+Virtual currency management with balance tracking
+
+Money transfers between users
+
+Spending statistics and rank system (Noob → Millionaire)
+
+Admin panel for user management
+
+Withdrawal and deposit functionality
+
+💬 Messenger
+Private Chats: Real-time one-on-one messaging
+
+Group Chats: Create and manage groups with roles
+
+Group owners can appoint administrators
+
+Add/remove members
+
+Role-based permissions (Owner, Admin, Member)
+
+Media Sharing: Send images and videos (up to 5MB)
+
+Cloud Storage: All messages stored on GitHub
+
+🎁 Gift System
+Virtual gift shop with 8 unique items
+
+Purchase gifts for yourself or friends
+
+Gift inventory collection
+
+Price range: 500 - 1,000,000 ₽
+
+Each gift has unique emoji and color theme
+
+🎮 MINE DROP 2.0 Game
+Mining-themed mini-game
+
+5 attempts per session
+
+Random block destruction
+
+Multiplier chests (2x-5x)
+
+Real-time balance updates
+
+🖼️ Media Features
+Image Viewer (OpenCV-powered):
+
+Zoom in/out
+
+Scroll for large images
+
+Save to disk
+
+Format support: PNG, JPG, JPEG, GIF, BMP
+
+Video Player (OpenCV-powered):
+
+Play/Pause controls
+
+Progress bar
+
+Time display
+
+Format support: MP4, AVI, MOV, MKV
+
+🌐 Cloud Integration
+GitHub-based data storage
+
+Cross-device synchronization
+
+Persistent chat history
+
+Media file storage
+
+🎨 Visual Effects
+Animated liquid background
+
+Ripple effects on button clicks
+
+Cyberpunk color scheme
+
+Smooth transitions
+
+Custom neon-styled buttons
+
+🛠️ Technical Stack
+Language: Python 3.12
+
+GUI Framework: Tkinter
+
+Image/Video Processing: OpenCV, Pillow
+
+Cloud Storage: PyGithub (GitHub API)
+
+Additional Libraries: NumPy, Base64
+
+📁 Data Structure
+text
+GitHub Repository Structure:
+├── data.txt          # User accounts and balances
+├── chat.txt          # Chat history
+├── gifts.txt         # Gift records
+├── groups.txt        # Group information
+└── media.txt         # Encoded media files
+👤 User Ranks
+Based on spending:
+
+Noob (< 10,000 ₽)
+
+Spender (10,000 - 49,999 ₽)
+
+Whale (50,000 - 149,999 ₽)
+
+Tycoon (150,000 - 399,999 ₽)
+
+Magnate (400,000 - 699,999 ₽)
+
+Shark (700,000 - 999,999 ₽)
+
+Millionaire (1,000,000+ ₽)
+
+🎯 Target Audience
+Cyberpunk enthusiasts
+
+Users looking for a fun virtual banking experience
+
+Communities wanting integrated chat and mini-games
+
+Educational purposes (demonstrating Python GUI applications)
+
+🔒 Security Features
+Password-protected accounts
+
+GitHub token authentication
+
+Admin-only privileged actions
+
+Secure base64 encoding for media
+
+💡 Unique Selling Points
+All-in-One: Banking + Messenger + Games + Gifts
+
+Cyberpunk Aesthetics: Unique visual style
+
+Cloud Sync: Data persists across devices
+
+OpenCV Integration: Professional media viewing
+
+Role-Based Groups: Advanced group management
+
+Multi-language: Russian and English support
